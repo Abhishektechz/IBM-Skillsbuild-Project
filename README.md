@@ -1,2 +1,2 @@
 # IBM-Skillsbuild-Project
-Machine learning project done on IBM Cloud.
+ML project done on IBM cloud.
